@@ -1,0 +1,11 @@
+# Nmap 7.99 scan initiated Tue Jun 30 21:38:13 2026 as: nmap -sS -oN scan.txt 10.12.147.0/24
+Nmap scan report for 10.12.147.231
+Host is up (0.00s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+3306/tcp open  mysql
+
+# Nmap done at Tue Jun 30 21:38:25 2026 -- 256 IP addresses (1 host up) scanned in 11.82 seconds
